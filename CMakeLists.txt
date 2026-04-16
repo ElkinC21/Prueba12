@@ -14,6 +14,7 @@ find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Core)
 
 add_executable(Proyecto
   main.cpp
+  pipi.h pipi.cpp
 )
 target_link_libraries(Proyecto Qt${QT_VERSION_MAJOR}::Core)
 
